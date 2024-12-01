@@ -13,9 +13,7 @@ dependencies{
     implementation ("junit:junit:4.13.2")
     implementation ("org.apache.logging.log4j:log4j-core:2.23.1")
     implementation ("org.apache.logging.log4j:log4j-api:2.23.1")
-    implementation("top.mrxiaom.mirai:overflow-core:0.9.9.515-f8d867b-SNAPSHOT")
-
-
+    implementation("top.mrxiaom.mirai:overflow-core-all:1.0.0")
 }
 
 repositories {
