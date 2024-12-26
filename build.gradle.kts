@@ -14,6 +14,11 @@ dependencies{
     implementation ("org.apache.logging.log4j:log4j-core:2.23.1")
     implementation ("org.apache.logging.log4j:log4j-api:2.23.1")
     implementation("top.mrxiaom.mirai:overflow-core-all:1.0.0")
+
+    //启用lombok
+    implementation ("org.projectlombok:lombok:1.18.36")
+    annotationProcessor("org.projectlombok:lombok:1.18.36")
+    compileOnly("org.projectlombok:lombok:1.18.36")
 }
 
 repositories {
